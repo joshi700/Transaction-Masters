@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    
+    <!-- Homepage -->
+    <url>
+        <loc>https://www.transactionmasters.com/</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    
+    <!-- About Us -->
+    <url>
+        <loc>https://www.transactionmasters.com/about.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Services Overview -->
+    <url>
+        <loc>https://www.transactionmasters.com/services.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Contact -->
+    <url>
+        <loc>https://www.transactionmasters.com/contact.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Events -->
+    <url>
+        <loc>https://www.transactionmasters.com/events.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Blog -->
+    <url>
+        <loc>https://www.transactionmasters.com/blog.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Service Detail Pages -->
+    <url>
+        <loc>https://www.transactionmasters.com/listing-coordinator.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://www.transactionmasters.com/contract-to-closing.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://www.transactionmasters.com/listing-to-closing.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://www.transactionmasters.com/crm-setup.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+</urlset>

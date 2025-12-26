@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Transaction Masters</title>
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="Images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="Images/favicon-16x16.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="Navbar"></div>
+
+    <div class="breadcrumb-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="page-title">About Us</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active">About Us</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <section class="service-cards-section">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">Our Story</h2>
+                    <p class="lead">
+                        Transaction Masters was founded with a simple mission: to help real estate professionals 
+                        succeed while maintaining a healthy work-life balance. We understand the challenges of managing 
+                        multiple transactions, staying compliant, and keeping clients happy—all while trying to grow your business.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="Images/BigPhoto.jpg" alt="Our Team" class="img-fluid rounded" />
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="mb-4">What We Do</h3>
+                    <p>
+                        We provide comprehensive transaction coordination services for real estate agents who want 
+                        to focus on what they do best—building relationships and closing deals. Our experienced 
+                        coordinators handle all the administrative details, ensuring every transaction flows smoothly 
+                        from start to finish.
+                    </p>
+                    <p>
+                        With years of experience in the real estate industry, we've helped hundreds of agents reduce 
+                        stress, increase productivity, and grow their businesses without sacrificing their personal time.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-12 text-center mb-4">
+                    <h2>Our Values</h2>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4>Integrity</h4>
+                        <p>We uphold the highest standards of honesty and ethical behavior in every transaction.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <h4>Excellence</h4>
+                        <p>We are committed to delivering exceptional service and exceeding expectations.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4>Partnership</h4>
+                        <p>We view ourselves as an extension of your team, dedicated to your success.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h2>Meet Our Team</h2>
+                    <p class="lead">Experienced professionals dedicated to your success</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <img src="Images/Saylee.JPG" alt="Team Member" class="rounded-circle mb-3" style="width: 150px; height: 150px; object-fit: cover;" />
+                        <h5>Saylee</h5>
+                        <p class="text-muted">Transaction Coordinator</p>
+                        <p>Expert in listing coordination with 10+ years of experience in real estate administration.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <img src="Images/Shraddha.JPG" alt="Team Member" class="rounded-circle mb-3" style="width: 150px; height: 150px; object-fit: cover;" />
+                        <h5>Shraddha</h5>
+                        <p class="text-muted">Senior Coordinator</p>
+                        <p>Specializes in contract-to-closing processes and compliance management.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <img src="Images/john-doe-circle.webp" alt="Team Member" class="rounded-circle mb-3" style="width: 150px; height: 150px; object-fit: cover;" />
+                        <h5>Team Member</h5>
+                        <p class="text-muted">CRM Specialist</p>
+                        <p>Helps agents leverage technology to automate and streamline their business.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="Footer"></div>
+    <a href="#" id="ArrowToTop" class="arrow-back-to d-none"><i class="bi bi-arrow-up"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="components/Navbar.js"></script>
+    <script src="components/Footer.js"></script>
+    <script>
+        const ArrowToTop = document.getElementById("ArrowToTop");
+        window.onscroll = function () {
+            if (document.body.scrollTop >= 800 || document.documentElement.scrollTop >= 800) {
+                ArrowToTop.classList.add("d-flex");
+                ArrowToTop.classList.remove("d-none");
+            } else {
+                ArrowToTop.classList.add("d-none");
+                ArrowToTop.classList.remove("d-flex");
+            }
+        };
+        ArrowToTop.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

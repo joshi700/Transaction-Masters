@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listing to Closing - Transaction Masters</title>
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="Images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="Images/favicon-16x16.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="Navbar"></div>
+
+    <div class="breadcrumb-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="page-title">Listing to Closing</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active">Listing to Closing</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <section class="pricing-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <div class="pricing-tier">Full Service Package</div>
+                            <div class="pricing-amount">$500</div>
+                            <div class="pricing-note">Complete seller transaction management</div>
+                        </div>
+
+                        <h4 class="service-section-title">
+                            <i class="bi bi-stars"></i>
+                            Complete Service Package
+                        </h4>
+                        <p style="color: #6b7280; margin-bottom: 30px;">
+                            Our most comprehensive service combines Listing Coordination and Contract to Closing services for a seamless, full-service experience.
+                        </p>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Pre-Listing Services
+                            </h5>
+                            <ul class="service-list">
+                                <li>Complete document collection and review</li>
+                                <li>Photography coordination and scheduling</li>
+                                <li>MLS listing input with professional description</li>
+                                <li>ShowingTime setup and configuration</li>
+                                <li>Pre-title order placement</li>
+                                <li>Marketing material preparation</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Active Listing Management
+                            </h5>
+                            <ul class="service-list">
+                                <li>Monitor showing activity and feedback</li>
+                                <li>Coordinate open house events</li>
+                                <li>Update listing information as needed</li>
+                                <li>Communicate with seller regularly</li>
+                                <li>Track market activity and adjust strategy</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Under Contract Services
+                            </h5>
+                            <ul class="service-list">
+                                <li>Review and process all purchase documents</li>
+                                <li>Coordinate inspection and appraisal</li>
+                                <li>Track all contingencies and deadlines</li>
+                                <li>Manage negotiations and addendums</li>
+                                <li>Liaise with title company and lender</li>
+                                <li>Order home warranty if requested</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Closing & Post-Closing
+                            </h5>
+                            <ul class="service-list">
+                                <li>Review closing disclosure for accuracy</li>
+                                <li>Coordinate final walkthrough</li>
+                                <li>Ensure all documents are properly executed</li>
+                                <li>Verify commission calculations</li>
+                                <li>Send congratulations to seller</li>
+                                <li>Request reviews and testimonials</li>
+                                <li>Provide complete transaction file to agent</li>
+                            </ul>
+                        </div>
+
+                        <h4 class="service-section-title mt-5">
+                            <i class="bi bi-trophy-fill"></i>
+                            Why Choose Full Service?
+                        </h4>
+                        <ul class="service-list">
+                            <li><strong>Single Point of Contact:</strong> One coordinator from listing to closing</li>
+                            <li><strong>Seamless Experience:</strong> No handoffs or communication gaps</li>
+                            <li><strong>Cost Savings:</strong> Bundle pricing saves you money</li>
+                            <li><strong>Peace of Mind:</strong> Every detail handled professionally</li>
+                            <li><strong>Better Results:</strong> Comprehensive oversight leads to smoother transactions</li>
+                        </ul>
+
+                        <button class="btn btn-primary">Get Started</button>
+                    </div>
+
+                    <p class="pricing-disclaimer">
+                        *Prices may vary and are subject to change. Services are highly customizable.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="Footer"></div>
+    <a href="#" id="ArrowToTop" class="arrow-back-to d-none"><i class="bi bi-arrow-up"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="components/Navbar.js"></script>
+    <script src="components/Footer.js"></script>
+    <script>
+        const ArrowToTop = document.getElementById("ArrowToTop");
+        window.onscroll = function () {
+            if (document.body.scrollTop >= 800 || document.documentElement.scrollTop >= 800) {
+                ArrowToTop.classList.add("d-flex");
+                ArrowToTop.classList.remove("d-none");
+            } else {
+                ArrowToTop.classList.add("d-none");
+                ArrowToTop.classList.remove("d-flex");
+            }
+        };
+        ArrowToTop.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

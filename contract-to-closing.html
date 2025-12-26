@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contract to Closing - Transaction Masters</title>
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="Images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="Images/favicon-16x16.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="Navbar"></div>
+
+    <div class="breadcrumb-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="page-title">Contract to Closing</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active">Contract to Closing</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <section class="pricing-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <div class="pricing-tier">Standard Package</div>
+                            <div class="pricing-amount">$350</div>
+                            <div class="pricing-note">Guiding buyers from contract to closing</div>
+                        </div>
+
+                        <h4 class="service-section-title">
+                            <i class="bi bi-file-earmark-check-fill"></i>
+                            Services Included
+                        </h4>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Document Management & Review
+                            </h5>
+                            <ul class="service-list">
+                                <li>Review purchase agreement and all addendums for completeness</li>
+                                <li>Verify all parties have signed and initialed properly</li>
+                                <li>Ensure earnest money deposit (EMD) receipt is received</li>
+                                <li>Create transaction in brokerage management system</li>
+                                <li>Upload all documents to transaction management platform</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Timeline & Coordination
+                            </h5>
+                            <ul class="service-list">
+                                <li>Track all critical deadlines and contingency dates</li>
+                                <li>Send reminders to all parties for upcoming deadlines</li>
+                                <li>Coordinate with title company for closing documents</li>
+                                <li>Schedule inspection, appraisal, and final walkthrough</li>
+                                <li>Monitor transaction progress and communicate updates</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Third-Party Coordination
+                            </h5>
+                            <ul class="service-list">
+                                <li>Coordinate with lender for loan approval status</li>
+                                <li>Work with home inspector to schedule and receive reports</li>
+                                <li>Communicate with appraiser for property valuation</li>
+                                <li>Liaise with title company for title search and insurance</li>
+                                <li>Order home warranty (if applicable)</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Closing Preparation
+                            </h5>
+                            <ul class="service-list">
+                                <li>Review closing disclosure (CD) for accuracy</li>
+                                <li>Verify commission calculations and splits</li>
+                                <li>Coordinate final walkthrough with buyer</li>
+                                <li>Ensure all contingencies are satisfied or removed</li>
+                                <li>Prepare closing package for all parties</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 style="font-size: 18px; font-weight: 600; color: #1e293b; margin-bottom: 15px;">
+                                Post-Closing
+                            </h5>
+                            <ul class="service-list">
+                                <li>Send congratulations email to buyer</li>
+                                <li>Provide complete transaction file to agent</li>
+                                <li>Request client review and testimonial</li>
+                                <li>Send thank you notes to all parties involved</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn btn-primary">Get Started</button>
+                    </div>
+
+                    <p class="pricing-disclaimer">
+                        *Prices may vary and are subject to change. Services are highly customizable.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="Footer"></div>
+    <a href="#" id="ArrowToTop" class="arrow-back-to d-none"><i class="bi bi-arrow-up"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="components/Navbar.js"></script>
+    <script src="components/Footer.js"></script>
+    <script>
+        const ArrowToTop = document.getElementById("ArrowToTop");
+        window.onscroll = function () {
+            if (document.body.scrollTop >= 800 || document.documentElement.scrollTop >= 800) {
+                ArrowToTop.classList.add("d-flex");
+                ArrowToTop.classList.remove("d-none");
+            } else {
+                ArrowToTop.classList.add("d-none");
+                ArrowToTop.classList.remove("d-flex");
+            }
+        };
+        ArrowToTop.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
